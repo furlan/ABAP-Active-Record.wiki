@@ -4,17 +4,17 @@
 
 **Step 1:** It's necessary to create a SAP Gateway service as picture bellow:
 
-![Entity Types and Sets](entity_types_sets.JPG)
+![Entity Types and Sets](https://raw.githubusercontent.com/wiki/furlan/ABAP-Active-Record/pics/entity_types_sets.JPG)
 
-![Properties of Request Entity Type](request_prop.JPG)
+![Properties of Request Entity Type](https://raw.githubusercontent.com/wiki/furlan/ABAP-Active-Record/pics/request_prop.JPG)
 
-![Properties of Result Entity Type](result_prop.JPG)
+![Properties of Result Entity Type](https://raw.githubusercontent.com/wiki/furlan/ABAP-Active-Record/pics/result_prop.JPG)
 
 **Step 2:** Generate Runtime objects.
 
 Follow Runtime Artifacts are expected (names could be slightly different):
 
-![Runtime Artifacts](runtime_artifacts.JPG)
+![Runtime Artifacts](https://raw.githubusercontent.com/wiki/furlan/ABAP-Active-Record/pics/runtime_artifacts.JPG)
 
 ## ABAP Implementation
 
@@ -48,25 +48,25 @@ You can clone the Github repository or [download ZIP file](https://github.com/fu
 
 To test your service, just open index.html file in your browser, enter your user/password for your service and you should get a screen like that:
 
-![Success installation](sucess_install.JPG)
+![Success installation](https://raw.githubusercontent.com/wiki/furlan/ABAP-Active-Record/pics/success_install.JPG)
 
 ### Create Entity
 
 Click on button "New Flight" and reload the page. A new flight should be created as bellow:
 
-![Create Entity](create_entity.JPG)
+![Create Entity](https://raw.githubusercontent.com/wiki/furlan/ABAP-Active-Record/pics/create_entity.JPG)
 
 ### Read Value
 
 Click on button "Read" and follow value should be retrieved in the "Price" field:
 
-![Read Value](read_value.JPG)
+![Read Value](https://raw.githubusercontent.com/wiki/furlan/ABAP-Active-Record/pics/read_value.JPG)
 
 ### Update Entity
 
 Enter a new numeric value into "New Price" fiel, for example 350 and click on button "Change". Reload the page and new price should be changed in the table:
 
-![Update Entity - New price in the table](update_value.JPG)
+![Update Entity - New price in the table](https://raw.githubusercontent.com/wiki/furlan/ABAP-Active-Record/pics/update_value.JPG)
 
 ### Delete Entity
 
