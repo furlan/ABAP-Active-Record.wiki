@@ -30,12 +30,12 @@ Done.
 
 Here is the JSON Model returned by _aarGetEntitySet_ method call above:
 
-`{"SFLIGHT":[`
-`{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/21/1997","PRICE":"555,00"},`
-`{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/22/1997","PRICE":"590,00"},`
-`{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/25/1997","PRICE":"490,00"},`
-`{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/30/1997","PRICE":"485,00"}`
-`]}`
+    {"SFLIGHT":[
+    {"CARRID":"LH","CONNID":"00002402","FLDATE":"08/21/1997","PRICE":"555,00"},
+    {"CARRID":"LH","CONNID":"00002402","FLDATE":"08/22/1997","PRICE":"590,00"},
+    {"CARRID":"LH","CONNID":"00002402","FLDATE":"08/25/1997","PRICE":"490,00"},
+    {"CARRID":"LH","CONNID":"00002402","FLDATE":"08/30/1997","PRICE":"485,00"}
+    ]}
 
 Repeat the same procedure for any other SAP table (SPFLI, MAKT, BKPF, T001W etc.). No auto-generate code is necessary. Just call proper methods with proper parameters.
 
@@ -63,16 +63,16 @@ It's necessary 8 requests in total for this example called in the same transacti
 
 Here is the return of **result** entity set method:
 
-`<model>SFLIGHT</model>`
-`<field>CARRID</field>`
-`<value>LH</value>`
-`<model>SFLIGHT</model>`
-`<field>CONNID</field>`
-`<value>2402</value>`
-`<model>SFLIGHT</model>`
-`<field>FLDATE</field>`
-`<value>08/21/1997</value>`
-`...`
+	<model>SFLIGHT</model>
+	<field>CARRID</field>
+	<value>LH</value>
+	<model>SFLIGHT</model>
+	<field>CONNID</field>
+	<value>2402</value>
+	<model>SFLIGHT</model>
+	<field>FLDATE</field>
+	<value>08/21/1997</value>
+	...
 
 ### ABAP
 
@@ -98,7 +98,7 @@ Used in _aarDelete_ method (DELETE) and execute DELETE SQL command.
 
 - RESULTSET_GET_ENTITY
 
-Used in _aarGetEntity_ method (GET) and execute SELECT SINGLE SQL command.
+Used in _aarGetSingleValue_ method (GET) and execute SELECT SINGLE SQL command.
 
 - RESULTSET_GET_ENTITYSET
 
@@ -127,14 +127,17 @@ Here is the list on parameters internal table for the method call above:
 
 Based on that parameters dynamic select is called like bellow:
 
-`* --- all dynamic retrieve`
-`    TRY.`
-`        SELECT (it_fields)`
-`        INTO TABLE <dyn_table>`
-`        FROM (me->ddic_table)`
-`        WHERE (it_where).`
-`      CATCH cx_root.`
-`    ENDTRY.`
+    * --- all dynamic retrieve
+        TRY.
+            SELECT (it_fields)
+            INTO TABLE <dyn_table>
+            FROM (me->ddic_table)
+            WHERE (it_where).
+          CATCH cx_root.
+            RAISE EXCEPTION TYPE /iwbep/cx_mgw_tech_exception.
+        ENDTRY.
 
+## Feedback
 
+I started this project to share my idea and the initial proof of concept. I'm not consider ready to be used in production and improvements are needed. However, in the pure open source spirity, I decided to share my idea and receive feedback from the community.
 

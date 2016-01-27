@@ -26,12 +26,12 @@ Daí, chamar o método para retornar os registros, conforme o requerimento:
 
 O retorno esperado é o objeto JSON abaixo:
 
-`{"SFLIGHT":[`
-`{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/21/1997","PRICE":"555,00"},`
-`{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/22/1997","PRICE":"590,00"},`
-`{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/25/1997","PRICE":"490,00"},`
-`{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/30/1997","PRICE":"485,00"}`
-`]}`
+	{"SFLIGHT":[
+	{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/21/1997","PRICE":"555,00"},
+	{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/22/1997","PRICE":"590,00"},
+	{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/25/1997","PRICE":"490,00"},
+	{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/30/1997","PRICE":"485,00"}
+	]}
 
 Agora é só repetir a mesma chamada para qualquer outra tabela (SPFLI, MAKT, BKPF, T001W etc.). Sem necessidade de gerar nenhum código automático. Somente chamada do método com os parâmetros apropriados.
 
@@ -71,7 +71,7 @@ Atualizar valor em um registro específico:
 
 `oARModel.aarUpdate("SFLIGHT", {carrid: "LH", connid: "2402", fldate: "20160119", price: "350.00"});``
 
-Novo valor do campo _PRICE_: "350.00".Novo
+Novo valor do campo _PRICE_: "350.00".
 
 #### Apagar (DELETE)
 

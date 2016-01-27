@@ -1,6 +1,6 @@
 # ABAP Active Record Kick-off Post - SAPUI5 Community Feedback
 
-Inspired by the [Ruby on Rails Active Record](http://guides.rubyonrails.org/active_record_basics.html), I started to work on an idea to replicate the concept of Active Record in SAPUI5. This post it to present that idea to community and get feedback. So comments are  welcome.
+Inspired by the [Ruby on Rails Active Record](http://guides.rubyonrails.org/active_record_basics.html), I started to work on an idea to replicate the concept of Active Record in SAPUI5. This post it to present that idea to community and get feedback. So comments are welcome.
 
 I published entire project at [Github](https://github.com/furlan/ABAP-Active-Record) and pull requestes are very welcome as well.
 
@@ -30,12 +30,12 @@ Done.
 
 Here is the JSON Model returned by _aarGetEntitySet_ method call above:
 
-`{"SFLIGHT":[`
-`{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/21/1997","PRICE":"555,00"},`
-`{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/22/1997","PRICE":"590,00"},`
-`{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/25/1997","PRICE":"490,00"},`
-`{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/30/1997","PRICE":"485,00"}`
-`]}`
+    {"SFLIGHT":[
+    {"CARRID":"LH","CONNID":"00002402","FLDATE":"08/21/1997","PRICE":"555,00"},
+    {"CARRID":"LH","CONNID":"00002402","FLDATE":"08/22/1997","PRICE":"590,00"},
+    {"CARRID":"LH","CONNID":"00002402","FLDATE":"08/25/1997","PRICE":"490,00"},
+    {"CARRID":"LH","CONNID":"00002402","FLDATE":"08/30/1997","PRICE":"485,00"}
+    ]}
 
 Repeat the same procedure for any other SAP table (SPFLI, MAKT, BKPF, T001W etc.). No auto-generate code is necessary. Just call proper methods with proper parameters.
 
@@ -95,26 +95,26 @@ Those methods basically will parse all parameters in the CRUD methods above and 
 
 The second main responsability is "translate" the return from SAP Gateway:
 
-`<model>SFLIGHT</model>`
-`<field>CARRID</field>`
-`<value>LH</value>`
-`<model>SFLIGHT</model>`
-`<field>CONNID</field>`
-`<value>2402</value>`
-`<model>SFLIGHT</model>`
-`<field>FLDATE</field>`
-`<value>08/21/1997</value>`
-`...`
+	<model>SFLIGHT</model>
+	<field>CARRID</field>
+	<value>LH</value>
+	<model>SFLIGHT</model>
+	<field>CONNID</field>
+	<value>2402</value>
+	<model>SFLIGHT</model>
+	<field>FLDATE</field>
+	<value>08/21/1997</value>
+	...
 
 
 To JSON format:
 
-`{"SFLIGHT":[`
-`{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/21/1997","PRICE":"555,00"},`
-`{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/22/1997","PRICE":"590,00"},`
-`{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/25/1997","PRICE":"490,00"},`
-`{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/30/1997","PRICE":"485,00"}`
-`]}`
+	{"SFLIGHT":[
+	{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/21/1997","PRICE":"555,00"},
+	{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/22/1997","PRICE":"590,00"},
+	{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/25/1997","PRICE":"490,00"},
+	{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/30/1997","PRICE":"485,00"}
+	]}
 
 ## Installation
 
