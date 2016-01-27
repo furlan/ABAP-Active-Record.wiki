@@ -1,6 +1,6 @@
 # ABAP Active Record - Post Inaugural
 
-Inspirado no [Active Record do Ruby on Rails](http://guides.rubyonrails.org/active_record_basics.html), eu comecei a trabalhar num projeto para replicar o mesmo conceito no SAPUI5. Em conjunto com esse texto, eu publiquei também um [blog na SCN](#) para apresentar a idéia e receber feedback. Segue a tradução adaptada do texto publicado no blog da SCN.
+Inspirado no [Active Record do Ruby on Rails](http://guides.rubyonrails.org/active_record_basics.html), eu comecei a trabalhar num projeto para replicar o mesmo conceito no SAPUI5. Em conjunto com esse texto, eu publiquei também dois blogs na blog na SCN, um com foco no [SAPUI5](http://scn.sap.com/community/developer-center/front-end/blog/2016/01/27/abap-active-record-kick-off-post--sapui5-community-feedback) e outro com foco no [ABAP](http://scn.sap.com/community/abap/blog/2016/01/27/abap-active-record-kick-off-post--abap-community-feedback) para apresentar a idéia e receber feedback. Segue a tradução adaptada do texto publicado no blog da SCN.
 
 Claro que o projeto todo está compartilhado no [Github](https://github.com/furlan/ABAP-Active-Record) e pronto para ser explorado.
 
@@ -33,6 +33,8 @@ O retorno esperado é o objeto JSON abaixo:
 	{"CARRID":"LH","CONNID":"00002402","FLDATE":"08/30/1997","PRICE":"485,00"}
 	]}
 
+Feito!
+
 Agora é só repetir a mesma chamada para qualquer outra tabela (SPFLI, MAKT, BKPF, T001W etc.). Sem necessidade de gerar nenhum código automático. Somente chamada do método com os parâmetros apropriados.
 
 ### Métodos CRUD
@@ -61,7 +63,7 @@ O modelo JSON retornado será o abaixo:
 
 Ler um valor uniário em um registro específico:
 
-`var value = oARModel.aarGetEntity("SFLIGHT", "PRICE", { carrid: sap.ui.getCore().byId("carrid").getValue(), connid: sap.ui.getCore().byId("connid").getValue(), fldate: sap.ui.getCore().byId("fldate").getValue() });`
+`var value = oARModel.aarGetSingleValue("SFLIGHT", "PRICE", { carrid: sap.ui.getCore().byId("carrid").getValue(), connid: sap.ui.getCore().byId("connid").getValue(), fldate: sap.ui.getCore().byId("fldate").getValue() });`
 
 Valor to preço atual, "500.00".
 

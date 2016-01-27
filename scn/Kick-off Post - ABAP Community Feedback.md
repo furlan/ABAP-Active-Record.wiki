@@ -2,17 +2,17 @@
 
 Inspired by the [Ruby on Rails Active Record](http://guides.rubyonrails.org/active_record_basics.html), I started to work on an idea to replicate the concept of Active Record in SAPUI5. This post it to present that idea to community and get feedback. So comments are  welcome.
 
-I published entire project at [Github](https://github.com/furlan/ABAP-Active-Record) and pull requestes are very welcome as well.
+I published entire project at [Github](https://github.com/furlan/ABAP-Active-Record) and pull requests are very welcome as well.
 
-> Note: I spend some time thinking if it's fits better here or on [SAPUI5 Developer Center](http://scn.sap.com/community/developer-center/front-end) community. Then I decide to write two posts. If you want to see the project from SAPUI5 perspective, check this [blog](#), otherwise keep reading.
+> Note: I spend some time thinking if it's fits better here or on [SAPUI5 Developer Center](http://scn.sap.com/community/developer-center/front-end) community. Then I decide to write two posts. If you want to see the project from SAPUI5 perspective, check this [blog](http://scn.sap.com/community/developer-center/front-end/blog/2016/01/27/abap-active-record-kick-off-post--sapui5-community-feedback), otherwise keep reading.
 
 ## Motivation
 
-Imagine that you need to retreive some records for a given sales order type from VBAK table. Later in the program you need to retrieve a set of materials from MARA table. Then some company code details from T001 table. Then deliveries from LIKP table. If you are using SAP Gateway, you need to create a service or entity type for each one of those requests.
+Imagine that you need to retrieve some records for a given sales order type from VBAK table. Later in the program you need to retrieve a set of materials from MARA table. Then some company code details from T001 table. Then deliveries from LIKP table. If you are using SAP Gateway, you need to create a service or entity type for each one of those requests.
 
 In order to avoid to create a new SAP Gateway service or entity type/set for simple retrieval records from SAP tables, the ABAP Active Record give direct access into the SAP tables in a very simple way.
 
-It's not the goal of this project to replace all programing at back-end, but avoid create new SAP Gateway objetcs just for some "incidental" table access.
+It’s not the goal of this project to replace all programming at back-end, but avoid create new SAP Gateway objects just for some “incidental” table access.
 
 ## How It Works
 
@@ -139,5 +139,5 @@ Based on that parameters dynamic select is called like bellow:
 
 ## Feedback
 
-I started this project to share my idea and the initial proof of concept. I'm not consider ready to be used in production and improvements are needed. However, in the pure open source spirity, I decided to share my idea and receive feedback from the community.
+I started this project to share my idea and the initial proof of concept. I'm not consider ready to be used in production and improvements are needed. However, in the pure open source spirit, I decided to share my idea and receive feedback from the community.
 

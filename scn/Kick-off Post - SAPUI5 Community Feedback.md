@@ -4,7 +4,7 @@ Inspired by the [Ruby on Rails Active Record](http://guides.rubyonrails.org/acti
 
 I published entire project at [Github](https://github.com/furlan/ABAP-Active-Record) and pull requestes are very welcome as well.
 
-> Note: I spend some time thinking if it's fits better here or on [ABAP Development](http://scn.sap.com/community/abap) community. Then I decide to write two posts. If you want to see the project from ABAP perspective, check this [blog](#), otherwise keep reading.
+> Note: I spend some time thinking if it's fits better here or on [ABAP Development](http://scn.sap.com/community/abap) community. Then I decide to write two posts. If you want to see the project from ABAP perspective, check this [blog](http://scn.sap.com/community/abap/blog/2016/01/27/abap-active-record-kick-off-post--abap-community-feedback), otherwise keep reading.
 
 ## Motivation
 
@@ -93,7 +93,7 @@ In the SAPUI5 side, I extended `sap.ui.model.odata.ODataModel` class and impleme
 
 Those methods basically will parse all parameters in the CRUD methods above and create batch calls to be submited to SAP Gateway.
 
-The second main responsability is "translate" the return from SAP Gateway:
+The second main responsibility is "translate" the return from SAP Gateway:
 
 	<model>SFLIGHT</model>
 	<field>CARRID</field>
@@ -122,4 +122,4 @@ You can find installation instructions in [this guide](https://github.com/furlan
 
 ## Feedback
 
-I started this project to share my idea and the initial proof of concept. I'm not consider ready to be used in production and improvements are needed. However, in the pure open source spirity, I decided to share my idea and receive feedback from the community.
+I started this project to share my idea and the initial proof of concept. I'm not consider ready to be used in production and improvements are needed. However, in the pure open source spirit, I decided to share my idea and receive feedback from the community.
