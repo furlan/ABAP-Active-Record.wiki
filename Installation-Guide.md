@@ -32,7 +32,20 @@ It's necessary to "install" ABAP code in the class ending `_DPC_EXT`, in the cas
 - `RESULTSET_GET_ENTITYSET`
 - `RESULTSET_UPDATE_ENTITY`
 
+And create follow methods bellow:
+
+- `GET_FIELDS_LIST`
+    - Returning parameter: `RE_FIELDS_LIST TYPE TY_T_PARSE_PARAMETER`
+- `GET_WHERE_CONDITIONS`
+    - Returning parameter: `RE_WHERE_LIST TYPE TY_T_PARSE_PARAMETER`
+- `ITAB_FACTORY`
+    - Returning parameter: `RE_REF_TABLE TYPE REF TO DATA`
+- `GET_FILLED_WORKAREA`
+    - Returning parameter: `RE_WA_FILLED TYPE REF TO DATA`
+
 Copy the content of files at ./abap into correspondent method.
+
+In the `PROTECTED SESSION.` include types from file ./abap/types.abap.
 
 Activate whole class.
 
